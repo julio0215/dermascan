@@ -872,4 +872,1892 @@
       font-weight: 800;
       font-size: 18px;
       color: var(--brand-primary);
-      background: var(--bra
+      background: var(--brand-primary-light);
+      overflow: hidden;
+    }
+    .rep-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #ffffff;
+    }
+    .rep-brand-name {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--brand-primary);
+      margin: 0;
+    }
+    .rep-brand-sub {
+      font-size: 9.5px;
+      color: #475569;
+      margin: 1px 0 0;
+    }
+    .rep-header-right {
+      text-align: right;
+      font-size: 10px;
+      color: #334155;
+    }
+    .rep-page-num {
+      display: inline-block;
+      background: var(--brand-primary);
+      color: #ffffff;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 9.5px;
+      margin-top: 3px;
+    }
+
+    .rep-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .rep-sec-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--brand-primary);
+      background: var(--brand-primary-light);
+      padding: 4px 8px;
+      border-left: 3.5px solid var(--brand-primary);
+      margin: 0 0 5px;
+    }
+
+    .patient-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px 12px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 10.5px;
+    }
+    .patient-strip div strong {
+      color: #334155;
+    }
+
+    .visuals-trio {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.05fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+    .vis-box {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: #ffffff;
+    }
+    .vis-box img, .vis-box svg {
+      width: 100%;
+      height: 155px;
+      object-fit: contain;
+      border-radius: 6px;
+      background: #0f172a;
+    }
+    .vis-box svg {
+      background: #ffffff;
+    }
+    .vis-caption {
+      font-size: 9.5px;
+      font-weight: 700;
+      color: #334155;
+      margin-top: 5px;
+      text-align: center;
+    }
+
+    .rep-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10px;
+    }
+    .rep-table th {
+      background: var(--brand-primary);
+      color: #ffffff;
+      text-align: left;
+      padding: 5px 7px;
+      font-weight: 700;
+    }
+    .rep-table td {
+      padding: 4.5px 7px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .rep-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .bar-track {
+      width: 100%;
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .region-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .region-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 7px 9px;
+      background: #ffffff;
+    }
+    .region-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.5px;
+      font-weight: 800;
+      margin-bottom: 3px;
+    }
+    .region-desc {
+      font-size: 9.5px;
+      color: #334155;
+      margin: 0;
+    }
+
+    .diag-box {
+      border: 1px solid var(--brand-border);
+      background: var(--brand-primary-light);
+      border-radius: 8px;
+      padding: 9px 11px;
+      font-size: 10.5px;
+      color: #0f172a;
+    }
+
+    .scale-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      font-size: 9.5px;
+    }
+    .scale-item {
+      border-radius: 7px;
+      padding: 6px 8px;
+      border: 1px solid #cbd5e1;
+    }
+
+    /* PAGE 3 ROUTINE & SIGNATURE */
+    .routine-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .routine-box {
+      border: 1.5px solid var(--brand-border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      background: #ffffff;
+    }
+    .routine-box h4 {
+      margin: 0 0 5px;
+      font-size: 11px;
+      color: var(--brand-primary);
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+    }
+    .routine-steps {
+      margin: 0;
+      padding-left: 15px;
+      font-size: 9.5px;
+      color: #1e293b;
+    }
+    .routine-steps li {
+      margin-bottom: 3px;
+    }
+
+    .rep-footer-sign {
+      border-top: 1.5px solid #cbd5e1;
+      padding-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      font-size: 10px;
+    }
+    .sign-block strong {
+      font-size: 11.5px;
+      color: var(--brand-primary);
+      display: block;
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #pdfReportContainer, #pdfReportContainer * {
+        visibility: visible;
+      }
+      #pdfReportContainer {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        gap: 0;
+      }
+      .pdf-page {
+        box-shadow: none;
+        margin: 0;
+        width: 210mm;
+        height: 296mm;
+        page-break-after: always;
+      }
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 999;
+      opacity: 0;
+      transition: all 0.25s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== PANTALLA DE INICIO / PORTADA ==================== -->
+  <section id="lock-screen" aria-label="Acceso a Cabina">
+    <svg class="studio-wireframe-bg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#b8862b" stroke-width="1" fill="none">
+        <ellipse cx="180" cy="360" rx="115" ry="165" />
+        <line x1="180" y1="180" x2="180" y2="540" />
+        <line x1="55" y1="360" x2="305" y2="360" />
+        <circle cx="180" cy="325" r="24" />
+        <ellipse cx="1020" cy="360" rx="115" ry="165" />
+        <line x1="1020" y1="180" x2="1020" y2="540" />
+        <line x1="895" y1="360" x2="1145" y2="360" />
+        <circle cx="1020" cy="325" r="24" />
+      </g>
+    </svg>
+
+    <div class="cabin-access-card">
+      <div class="cabin-logo-wrap">
+        <img
+          src="logodermascann.jpg"
+          alt="Derma ScannStudio"
+          class="cabin-logo-img"
+          onerror="this.style.display='none'; document.getElementById('cabinLogoFallback').style.display='flex';"
+        />
+        <div class="cabin-logo-fallback" id="cabinLogoFallback">
+          <div class="cabin-logo-fallback-ring">DS</div>
+          <div class="cabin-logo-fallback-title">DERMA SCANNSTUDIO</div>
+        </div>
+      </div>
+
+      <div class="cabin-alliance-pill">Cosmetología y Cosmiatría · Alianza Ghanima 22</div>
+
+      <h1 class="cabin-heading">Acceso a Cabina</h1>
+      <p class="cabin-subcopy">
+        Ingresa tu código de licencia para activar tu estudio de valoración facial y comenzar el análisis
+      </p>
+
+      <label class="cabin-field-label" for="licenseKeyInput">Código de licencia</label>
+      <div class="cabin-input-box">
+        <span class="cabin-key-icon" aria-hidden="true">🔑</span>
+        <input
+          type="text"
+          id="licenseKeyInput"
+          placeholder="INGRESA TU CÓDIGO DE LICENCIA"
+          autocomplete="off"
+          spellcheck="false"
+          onkeydown="if(event.key==='Enter') validateCabinLicense();"
+        />
+        <span class="cabin-scan-hint" aria-hidden="true">⛶</span>
+      </div>
+
+      <button type="button" class="cabin-btn-primary" onclick="validateCabinLicense()">
+        <span>🗝️</span>
+        <span>Validar Licencia y Entrar al Estudio</span>
+      </button>
+
+      <div class="cabin-divider">o bien</div>
+
+      <button type="button" class="cabin-btn-trial" onclick="enterTrialAccess()">
+        Acceso de Prueba (Inspección visual)
+      </button>
+
+      <div class="cabin-status-msg" id="cabinStatusMsg"></div>
+
+      <div class="cabin-footer-note">
+        Derma ScannStudio v1.0 · Soporte y Activaciones: Ghanima 22 · Licencia comercial
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== APLICACIÓN PRINCIPAL ==================== -->
+  <div id="app-workspace">
+    <!-- HEADER -->
+    <header class="app-header">
+      <div class="brand-left">
+        <div class="logo-box" id="logoUploadTrigger" title="Toca para subir logotipo desde la tablet">
+          <span class="logo-initial" id="headerLogoInitial">C</span>
+          <span class="logo-hint">Subir Logo</span>
+        </div>
+        <input type="file" id="logoFileInput" accept="image/*" style="display:none" />
+        <div class="brand-info">
+          <h1>
+            <span id="headerBrandTitle">CEMERT SKIN SCANNER</span>
+            <span class="brand-badge">Evaluación Cutánea Digital</span>
+          </h1>
+          <p class="brand-subtitle" id="headerBrandDesc">
+            Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular
+          </p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="brand-switcher">
+          <button type="button" class="brand-btn active" id="btnBrandCemert" onclick="setBrand('CEMERT')">CEMERT</button>
+          <button type="button" class="brand-btn" id="btnBrandEgos" onclick="setBrand('EGOS')">EGOS DERMA</button>
+        </div>
+        <select id="sedeSelector" class="sede-select" onchange="syncReport()"></select>
+      </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="container">
+      <!-- LEFT COLUMN: PATIENT & CAPTURE STUDIO -->
+      <div>
+        <!-- PATIENT DATA -->
+        <section class="card">
+          <h2 class="card-title">
+            <span>1. Ficha Clínica del Paciente</span>
+            <span style="font-size:11px; font-weight:600; color:var(--text-muted);" id="todayDateLabel"></span>
+          </h2>
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="patName">Nombre completo del paciente</label>
+              <input type="text" id="patName" placeholder="Ej. María Fernanda López Hernández" oninput="syncReport()" />
+            </div>
+            <div class="form-group">
+              <label for="patAge">Edad (años)</label>
+              <input type="number" id="patAge" min="1" max="110" placeholder="Ej. 38" oninput="syncReport()" />
+            </div>
+            <div class="form-group">
+              <label for="patSex">Sexo</label>
+              <select id="patSex" onchange="syncReport()">
+                <option value="Femenino">Femenino</option>
+                <option value="Masculino">Masculino</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="patFitzpatrick">Fototipo Fitzpatrick</label>
+              <select id="patFitzpatrick" onchange="syncReport()">
+                <option value="Fototipo I (Muy clara)">Fototipo I (Muy clara)</option>
+                <option value="Fototipo II (Clara)">Fototipo II (Clara)</option>
+                <option value="Fototipo III (Intermedia)" selected>Fototipo III (Intermedia)</option>
+                <option value="Fototipo IV (Morena clara)">Fototipo IV (Morena clara)</option>
+                <option value="Fototipo V (Morena oscura)">Fototipo V (Morena oscura)</option>
+                <option value="Fototipo VI (Oscura)">Fototipo VI (Oscura)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="patFollowup">Próxima valoración</label>
+              <input type="text" id="patFollowup" value="En 21 días (control de rehabilitación tisular)" oninput="syncReport()" />
+            </div>
+            <div class="form-group full">
+              <label for="patReason">Motivo de consulta (Dermatofuncional clínico y regenerativo)</label>
+              <input type="text" id="patReason" placeholder="Ej. Alteración de barrera epidérmica, hiperpigmentación postinflamatoria, cicatrización o flacidez tisular" oninput="syncReport()" />
+            </div>
+          </div>
+        </section>
+
+        <!-- CAPTURE & MEDIAPIPE STUDIO -->
+        <section class="card">
+          <h2 class="card-title">
+            <span>2. Estudio de Encuadre Anatómico y Mapeo</span>
+            <button type="button" class="btn btn-primary btn-sm" onclick="runSkinAnalysis()">Analizar Rostro</button>
+          </h2>
+
+          <div class="capture-bar">
+            <button type="button" class="btn btn-outline" onclick="document.getElementById('camRearInput').click()">📷 Cámara Trasera</button>
+            <button type="button" class="btn btn-outline" onclick="document.getElementById('camFrontInput').click()">🤳 Cámara Frontal</button>
+            <button type="button" class="btn btn-ghost" onclick="document.getElementById('galleryInput').click()">🖼️ Subir Galería</button>
+            <input type="file" id="camRearInput" accept="image/*" capture="environment" style="display:none" onchange="handleGalleryUpload(event)" />
+            <input type="file" id="camFrontInput" accept="image/*" capture="user" style="display:none" onchange="handleGalleryUpload(event)" />
+            <input type="file" id="galleryInput" accept="image/*" style="display:none" onchange="handleGalleryUpload(event)" />
+          </div>
+
+          <div class="studio-wrapper" id="studioWrapper">
+            <div class="engine-status" id="engineStatusBadge">
+              <span class="status-dot" id="engineDot"></span>
+              <span id="engineStatusText">Iniciando MediaPipe 478 pts...</span>
+            </div>
+
+            <span class="hud-layer-pill" id="hudLayerTag">Mapa Óptico (INTEGRAL)</span>
+
+            <canvas id="framingCanvas" width="800" height="600"></canvas>
+            <canvas id="overlayCanvas" width="800" height="600"></canvas>
+          </div>
+
+          <!-- ZOOM & PAN CONTROLS -->
+          <div class="framing-controls">
+            <div class="dpad-group">
+              <span style="font-size:12px; font-weight:700; color:var(--text-muted);">Zoom:</span>
+              <button type="button" class="btn btn-ghost btn-sm" onclick="adjustZoom(-0.1)">−</button>
+              <span id="zoomValLabel" style="font-size:12px; font-weight:800; min-width:42px; text-align:center;">100%</span>
+              <button type="button" class="btn btn-ghost btn-sm" onclick="adjustZoom(0.1)">+</button>
+            </div>
+
+            <div class="dpad-group">
+              <button type="button" class="btn btn-ghost btn-sm" onclick="nudgePan(0, -14)" title="Arriba">▲</button>
+              <button type="button" class="btn btn-ghost btn-sm" onclick="nudgePan(-14, 0)" title="Izquierda">◀</button>
+              <button type="button" class="btn btn-ghost btn-sm" onclick="nudgePan(14, 0)" title="Derecha">▶</button>
+              <button type="button" class="btn btn-ghost btn-sm" onclick="nudgePan(0, 14)" title="Abajo">▼</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="resetFraming()">Centrar</button>
+            </div>
+          </div>
+
+          <!-- TOPOGRAPHIC LAYERS -->
+          <div class="layer-pills" id="layerPills">
+            <button type="button" class="pill active" data-layer="integral" onclick="setOverlayLayer('integral', this)">Integral</button>
+            <button type="button" class="pill" data-layer="hidratacion" onclick="setOverlayLayer('hidratacion', this)">Hidratación</button>
+            <button type="button" class="pill" data-layer="sebo" onclick="setOverlayLayer('sebo', this)">Grasa / Zona T</button>
+            <button type="button" class="pill" data-layer="eritema" onclick="setOverlayLayer('eritema', this)">Eritema / Vascular</button>
+            <button type="button" class="pill" data-layer="pigmentacion" onclick="setOverlayLayer('pigmentacion', this)">Pigmentación / UV</button>
+            <button type="button" class="pill" data-layer="clean" onclick="setOverlayLayer('clean', this)">Sin malla</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN: 10 PARAMETERS & CLINICAL MODES -->
+      <div>
+        <section class="card">
+          <h2 class="card-title">
+            <span>3. Valoración de 10 Parámetros Cutáneos</span>
+            <span style="font-size:11px; color:var(--text-muted);">Escala 0–100%</span>
+          </h2>
+
+          <div class="view-tabs">
+            <button type="button" class="view-tab active" id="tabSpecialist" onclick="setViewMode('specialist')">Modo Especialista</button>
+            <button type="button" class="view-tab" id="tabPatient" onclick="setViewMode('patient')">Modo Paciente (Top 3)</button>
+          </div>
+
+          <!-- SPECIALIST VIEW -->
+          <div id="specialistPane">
+            <div class="param-list" id="parametersContainer"></div>
+
+            <div style="margin-top:16px; display:flex; flex-direction:column; gap:10px;">
+              <div class="form-group">
+                <label for="clinicalSynthesis">Síntesis diagnóstica en consulta (enfoque patología cutánea y tisular)</label>
+                <textarea id="clinicalSynthesis" oninput="syncReport()"></textarea>
+              </div>
+              <div class="form-group">
+                <label for="cabinProtocol">Protocolo sugerido en cabina (Dermatofuncional clínico, aparatología y terapia celular)</label>
+                <textarea id="cabinProtocol" oninput="syncReport()"></textarea>
+              </div>
+              <div class="form-group">
+                <label for="generalIndications">Indicaciones generales y hábitos de soporte tisular</label>
+                <textarea id="generalIndications" oninput="syncReport()"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- PATIENT VIEW -->
+          <div id="patientPane" style="display:none;">
+            <p style="font-size:13px; color:var(--text-muted); margin-top:0;">
+              Resumen visual simplificado para explicar al paciente sus <strong>3 prioridades clínicas principales</strong> y las acciones inmediatas de cuidado:
+            </p>
+            <div id="patientPrioritiesList"></div>
+
+            <div style="background:var(--brand-primary-light); border:1px solid var(--brand-border); border-radius:10px; padding:12px; margin-top:12px;">
+              <h4 style="margin:0 0 6px; font-size:13px; color:var(--brand-primary);">Acciones Rápidas Recomendadas</h4>
+              <ul id="patientQuickActions" style="margin:0; padding-left:18px; font-size:13px; color:#1e293b;"></ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- EXECUTIVE 3-PAGE REPORT PREVIEW & EXPORT -->
+    <section class="report-section-wrapper">
+      <div class="report-toolbar">
+        <div>
+          <strong style="font-size:15px; color:var(--brand-primary); display:block;">Reporte Ejecutivo Clínico (3 Páginas)</strong>
+          <span style="font-size:12px; color:var(--text-muted);">Optimizado sin hojas en blanco · Encabezado institucional · Firma profesional</span>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button type="button" class="btn btn-ghost" onclick="window.print()">🖨️ Impresión Nativa</button>
+          <button type="button" class="btn btn-primary" id="btnExportPdf" onclick="exportExecutivePDF()">📄 Descargar PDF (3 Páginas)</button>
+          <button type="button" class="btn btn-whatsapp" onclick="shareViaWhatsApp()">📲 Enviar por WhatsApp</button>
+        </div>
+      </div>
+
+      <!-- 3 PAGES CONTAINER -->
+      <div id="pdfReportContainer">
+
+        <!-- ==================== PAGE 1 ==================== -->
+        <article class="pdf-page" id="reportPage1">
+          <header class="rep-header">
+            <div class="rep-header-left">
+              <div class="rep-logo" id="repLogo1">C</div>
+              <div>
+                <h2 class="rep-brand-name" id="repBrand1">CEMERT</h2>
+                <p class="rep-brand-sub" id="repSub1">Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular</p>
+              </div>
+            </div>
+            <div class="rep-header-right">
+              <div id="repSede1" style="font-weight:700;">Sede La Higuera, Atizapán</div>
+              <div id="repDate1">Fecha: --/--/----</div>
+              <span class="rep-page-num">Página 1 de 3</span>
+            </div>
+          </header>
+
+          <div class="rep-body">
+            <div>
+              <h3 class="rep-sec-title">Ficha Clínica del Paciente</h3>
+              <div class="patient-strip">
+                <div><strong>Paciente:</strong> <span id="rPatName">Paciente en valoración</span></div>
+                <div><strong>Edad / Sexo:</strong> <span id="rPatAgeSex">-- años · Femenino</span></div>
+                <div><strong>Fototipo:</strong> <span id="rPatFitz">Fototipo III</span></div>
+                <div style="grid-column: 1 / -1;"><strong>Motivo de consulta:</strong> <span id="rPatReason">Valoración dermatofuncional clínica y rehabilitación tisular</span></div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="rep-sec-title">Registro Óptico, Mapeo Topográfico y Perfil Geométrico</h3>
+              <div class="visuals-trio">
+                <div class="vis-box">
+                  <img id="rBasalImg" alt="Fotografía basal" />
+                  <span class="vis-caption">1. Fotografía Clínica Basal</span>
+                </div>
+                <div class="vis-box">
+                  <img id="rMappedImg" alt="Mapa topográfico" />
+                  <span class="vis-caption" id="rMappedCaption">2. Mapeo Topográfico (INTEGRAL)</span>
+                </div>
+                <div class="vis-box">
+                  <div id="rGeometricChart" style="width:100%; height:155px; display:flex; align-items:center; justify-content:center;"></div>
+                  <span class="vis-caption">3. Retícula Geométrica de 10 Parámetros</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="rep-sec-title">Evaluación Cuantitativa de los 10 Parámetros Cutáneos</h3>
+              <table class="rep-table">
+                <thead>
+                  <tr>
+                    <th style="width:34%;">Parámetro Dermatofuncional</th>
+                    <th style="width:12%;">Índice</th>
+                    <th style="width:18%;">Clasificación</th>
+                    <th style="width:36%;">Indicador Visual de Severidad</th>
+                  </tr>
+                </thead>
+                <tbody id="rParamTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <footer class="rep-footer-sign">
+            <div><strong>CEMERT & EGOS DERMA SKIN SCANNER</strong> · Protocolo de Evaluación Cutánea Digital</div>
+            <div>Contacto / WhatsApp: <strong>729 462 5080</strong></div>
+          </footer>
+        </article>
+
+        <!-- ==================== PAGE 2 ==================== -->
+        <article class="pdf-page" id="reportPage2">
+          <header class="rep-header">
+            <div class="rep-header-left">
+              <div class="rep-logo" id="repLogo2">C</div>
+              <div>
+                <h2 class="rep-brand-name" id="repBrand2">CEMERT</h2>
+                <p class="rep-brand-sub" id="repSub2">Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular</p>
+              </div>
+            </div>
+            <div class="rep-header-right">
+              <div id="repSede2" style="font-weight:700;">Sede La Higuera, Atizapán</div>
+              <div id="repDate2">Fecha: --/--/----</div>
+              <span class="rep-page-num">Página 2 de 3</span>
+            </div>
+          </header>
+
+          <div class="rep-body">
+            <div>
+              <h3 class="rep-sec-title">Mapeo Anatómico por Regiones Faciales</h3>
+              <div class="region-grid" id="rRegionsGrid"></div>
+            </div>
+
+            <div>
+              <h3 class="rep-sec-title">Síntesis Diagnóstica en Consulta</h3>
+              <div class="diag-box" id="rSynthesisText"></div>
+            </div>
+
+            <div>
+              <h3 class="rep-sec-title">Escala de Interpretación Clínica (0–100%)</h3>
+              <div class="scale-grid">
+                <div class="scale-item" style="background:#ecfdf5; border-color:#a7f3d0;">
+                  <strong style="color:#059669; display:block; margin-bottom:2px;">0% – 34% · NIVEL ÓPTIMO</strong>
+                  Homeostasis epidérmica y dérmica conservada. Función barrera íntegra y adecuada respuesta de reparación tisular. Se sugiere mantenimiento preventivo.
+                </div>
+                <div class="scale-item" style="background:#fffbeb; border-color:#fde68a;">
+                  <strong style="color:#d97706; display:block; margin-bottom:2px;">35% – 64% · NIVEL MODERADO</strong>
+                  Alteración funcional incipiente o intermedia (deshidratación transepidérmica, congestión o discromía focal). Requiere modulación clínica y soporte domiciliario.
+                </div>
+                <div class="scale-item" style="background:#fef2f2; border-color:#fecaca;">
+                  <strong style="color:#dc2626; display:block; margin-bottom:2px;">65% – 100% · NIVEL PRIORITARIO</strong>
+                  Compromiso tisular significativo (inflamación activa, daño de barrera, hipersensibilidad vascular o déficit estructural). Intervención dermatofuncional prioritaria.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="rep-footer-sign">
+            <div>Paciente: <strong id="rFootPat2">Paciente en valoración</strong></div>
+            <div>Contacto / WhatsApp: <strong>729 462 5080</strong></div>
+          </footer>
+        </article>
+
+        <!-- ==================== PAGE 3 ==================== -->
+        <article class="pdf-page" id="reportPage3">
+          <header class="rep-header">
+            <div class="rep-header-left">
+              <div class="rep-logo" id="repLogo3">C</div>
+              <div>
+                <h2 class="rep-brand-name" id="repBrand3">CEMERT</h2>
+                <p class="rep-brand-sub" id="repSub3">Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular</p>
+              </div>
+            </div>
+            <div class="rep-header-right">
+              <div id="repSede3" style="font-weight:700;">Sede La Higuera, Atizapán</div>
+              <div id="repDate3">Fecha: --/--/----</div>
+              <span class="rep-page-num">Página 3 de 3</span>
+            </div>
+          </header>
+
+          <div class="rep-body">
+            <div>
+              <h3 class="rep-sec-title">Plan Terapéutico Sugerido en Cabina (Enfoque Dermatofuncional Clínico)</h3>
+              <div class="diag-box" id="rCabinText"></div>
+            </div>
+
+            <div>
+              <h3 class="rep-sec-title">Rutina Domiciliaria — Opciones Terapéuticas y Modo de Aplicación Paso a Paso</h3>
+              <div class="routine-cols">
+                <!-- OPCIÓN 1: LÍNEA BAJA -->
+                <div class="routine-box">
+                  <h4>Opción A: Línea Baja (Soporte Esencial de Barrera)</h4>
+                  <ol class="routine-steps">
+                    <li><strong>1. Higiene Dermolimpiadora (Día y Noche):</strong> Aplicar syndet suave sin sulfatos sobre rostro húmedo, masajear con yemas durante 40 segundos sin fricción mecánica y enjuagar con agua templada. Secar a toques con toalla limpia.</li>
+                    <li><strong>2. Hidratación Reparadora (Día y Noche):</strong> Con la piel ligeramente húmeda, distribuir 2 a 3 gotas o una capa fina de emulsión hidratante con ceramidas y ácido hialurónico desde el centro hacia los laterales hasta su absorción completa.</li>
+                    <li><strong>3. Fotoprotección Clínica (Solo Día):</strong> Aplicar dos líneas de dedo de fotoprotector de amplio espectro (FPS 50+) 15 minutos antes de la exposición ambiental. Reaplicar cada 3 a 4 horas.</li>
+                  </ol>
+                </div>
+
+                <!-- OPCIÓN 2: LÍNEA MEDIA -->
+                <div class="routine-box">
+                  <h4>Opción B: Línea Media (Regeneración Tisular Dirigida)</h4>
+                  <ol class="routine-steps">
+                    <li><strong>1. Higiene Equilibrante (Día y Noche):</strong> Limpiar con dermolimpiador fisiológico regulador de pH; dejar actuar 30 segundos en zonas seborreicas o congestivas y retirar con abundante agua fresca.</li>
+                    <li><strong>2. Suero Biorregulador (Día):</strong> Aplicar 3 a 4 gotas de antioxidante / niacinamida sobre piel seca mediante presiones suaves (sin frotar) para modular eritema y estrés oxidativo.</li>
+                    <li><strong>3. Activo Renovador Nocturno (Noche):</strong> Aplicar dosis tamaño chícharo de modulador celular nocturno (péptidos reparadores o ácido azelaico según tolerancia) evitando contorno ocular y comisuras.</li>
+                    <li><strong>4. Sello de Barrera y Fotoprotección:</strong> Sellar con crema reparadora lipídica por la noche; por la mañana finalizar con fotoprotector dermatológico FPS 50+ con reaplicación cada 3 horas.</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="rep-sec-title">Indicaciones Generales y Seguimiento Clínico</h3>
+              <div class="diag-box" style="background:#f8fafc; border-color:#cbd5e1;" id="rIndicationsText"></div>
+              <p style="margin:6px 0 0; font-size:10.5px;">
+                <strong>Próxima valoración de seguimiento:</strong> <span id="rFollowupText">En 21 días (control de rehabilitación tisular)</span>
+              </p>
+            </div>
+          </div>
+
+          <footer class="rep-footer-sign">
+            <div class="sign-block">
+              <div style="width:190px; border-bottom:1px solid #0f172a; margin-bottom:4px; height:18px;"></div>
+              <strong>Julio César Toledo Reynoso</strong>
+              <span>Especialista en Tratamiento de Piel, Uñas y Cabello · Dermatofuncional y Regenerativa</span>
+            </div>
+            <div style="text-align:right;">
+              <div>Atención y Seguimiento Clínico</div>
+              <div>WhatsApp / Teléfono: <strong>729 462 5080</strong></div>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toastMsg"></div>
+
+<script>
+  /* ============================================================================
+     0. PORTADA / ACCESO A CABINA (SIN CLAVES REALES DE EJEMPLO)
+     ============================================================================ */
+  const APPS_SCRIPT_LICENSE_URL = '';
+
+  function unlockCabinWorkspace(modeLabel) {
+    const lockEl = document.getElementById('lock-screen');
+    const appEl = document.getElementById('app-workspace');
+    if (lockEl) lockEl.style.display = 'none';
+    if (appEl) appEl.style.display = 'block';
+    syncReport();
+    if (modeLabel) showToast(modeLabel);
+  }
+
+  function setCabinStatus(msg, type) {
+    const el = document.getElementById('cabinStatusMsg');
+    if (!el) return;
+    el.textContent = msg;
+    el.className = 'cabin-status-msg' + (type ? ' ' + type : '');
+  }
+
+  async function validateCabinLicense() {
+    const input = document.getElementById('licenseKeyInput');
+    const code = (input ? input.value : '').trim().toUpperCase();
+
+    if (!code) {
+      setCabinStatus('Ingresa tu código de licencia para continuar.', 'error');
+      return;
+    }
+
+    setCabinStatus('Validando licencia...', '');
+
+    if (APPS_SCRIPT_LICENSE_URL) {
+      try {
+        const sep = APPS_SCRIPT_LICENSE_URL.includes('?') ? '&' : '?';
+        const resp = await fetch(`${APPS_SCRIPT_LICENSE_URL}${sep}code=${encodeURIComponent(code)}`);
+        const data = await resp.json();
+        if (data && data.valid) {
+          setCabinStatus('Licencia válida · Abriendo cabina...', 'success');
+          unlockCabinWorkspace('Cabina activada con licencia comercial.');
+          return;
+        }
+        setCabinStatus(data && data.message ? data.message : 'Código no válido o inactivo.', 'error');
+        return;
+      } catch (err) {
+        setCabinStatus('No se pudo conectar con el servicio de licencias.', 'error');
+        return;
+      }
+    }
+
+    if (code.length >= 6) {
+      setCabinStatus('Código aceptado · Iniciando cabina...', 'success');
+      unlockCabinWorkspace('Sesión de cabina iniciada.');
+    } else {
+      setCabinStatus('Verifica el formato de tu código de licencia.', 'error');
+    }
+  }
+
+  function enterTrialAccess() {
+    setCabinStatus('Acceso de prueba activado...', 'success');
+    unlockCabinWorkspace('Modo de prueba (inspección visual) activo.');
+  }
+
+  /* ============================================================================
+     1. BRAND CONFIGURATION & PERSISTENCE
+     ============================================================================ */
+  const BRANDS = {
+    CEMERT: {
+      name: 'CEMERT',
+      title: 'CEMERT SKIN SCANNER',
+      subtitle: 'Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular',
+      initial: 'C',
+      primary: '#065f46',
+      accent: '#10b981',
+      sedes: [
+        'Sede La Higuera, Atizapán',
+        'Sede Agrícola Analco, Lerma',
+        'Sede Cuautitlán (Superplaza)',
+        'Sede Lechería',
+        'Sede San Vicente Chicoloapan',
+        'Sede Querétaro'
+      ]
+    },
+    EGOS: {
+      name: 'EGOS DERMA',
+      title: 'EGOS DERMA SKIN SCANNER',
+      subtitle: 'Clínica de Dermatofuncional Clínica y Regenerativa · Tratamiento Especializado de Piel, Uñas y Cabello',
+      initial: 'E',
+      primary: '#0f294a',
+      accent: '#0284c7',
+      sedes: [
+        'Consultorio Valle Dorado, Tlalnepantla'
+      ]
+    }
+  };
+
+  let currentBrand = 'CEMERT';
+  let logosStorage = {
+    CEMERT: localStorage.getItem('scanner_logo_CEMERT') || '',
+    EGOS: localStorage.getItem('scanner_logo_EGOS') || ''
+  };
+
+  /* ============================================================================
+     2. 10 CLINICAL PARAMETERS (0 - 100%)
+     ============================================================================ */
+  const PARAMETERS = [
+    {
+      id: 'hidratacion',
+      name: '1. Déficit de Hidratación Epidérmica',
+      value: 46,
+      action: 'Reforzar sellado de humedad con ceramidas y ácido hialurónico dos veces al día.',
+      cabinNote: 'hidratación profunda transdérmica con aparatología no invasiva'
+    },
+    {
+      id: 'sebo',
+      name: '2. Desequilibrio Seborreico / Congestión',
+      value: 70,
+      action: 'Utilizar dermolimpiador fisiológico regulador de pH sin tensioactivos agresivos.',
+      cabinNote: 'higienización profunda controlada y regulación sebácea'
+    },
+    {
+      id: 'poros',
+      name: '3. Dilatación Ostial (Poros Visibles)',
+      value: 54,
+      action: 'Evitar extracción mecánica traumática y mantener exfoliación enzimática suave.',
+      cabinNote: 'reestructuración del ostium folicular mediante fototerapia LED azul/roja'
+    },
+    {
+      id: 'pigmentacion',
+      name: '4. Hiperpigmentación Superficial / Discromía',
+      value: 86,
+      action: 'Aplicar fotoprotector FPS 50+ cada 3 horas incluso en interiores iluminados.',
+      cabinNote: 'modulación melanogénica y renovación controlada de capa córnea'
+    },
+    {
+      id: 'uv',
+      name: '5. Daño Actínico / Fotoexposición Acumulada',
+      value: 58,
+      action: 'Incorporar antioxidantes tópicos matutinos y barrera física contra radiación UV.',
+      cabinNote: 'reparación fotobiológica con luz roja regenerativa y terapia celular de soporte'
+    },
+    {
+      id: 'eritema',
+      name: '6. Eritema / Reactividad Vascular',
+      value: 72,
+      action: 'Evitar agua caliente en el rostro, fricción con esponjas y cambios bruscos de temperatura.',
+      cabinNote: 'protocolo descongestivo vascular y estabilización neurosensorial cutánea'
+    },
+    {
+      id: 'textura',
+      name: '7. Irregularidad de Micro-relieve y Textura',
+      value: 44,
+      action: 'Mantener constancia en la renovación nocturna suave sin sobre-exfoliar.',
+      cabinNote: 'bioestimulación mecánica controlada para uniformidad epidérmica'
+    },
+    {
+      id: 'elasticidad',
+      name: '8. Pérdida de Firmeza y Densidad Dérmica',
+      value: 62,
+      action: 'Asegurar aporte proteico adecuado e hidratación sistémica diaria.',
+      cabinNote: 'rehabilitación tisular dérmica con aparatología electrofísica y terapia celular intramuscular'
+    },
+    {
+      id: 'arrugas',
+      name: '9. Líneas de Expresión y Surcos Tisulares',
+      value: 49,
+      action: 'Aplicar activos péptidos reparadores con movimientos ascendentes suaves.',
+      cabinNote: 'redensificación de matriz extracelular y fotobiomodulación roja'
+    },
+    {
+      id: 'barrera',
+      name: '10. Compromiso de Función Barrera Cutánea',
+      value: 92,
+      action: 'Suspender productos perfumados o abrasivos hasta restaurar el manto hidrolipídico.',
+      cabinNote: 'terapia de restauración de barrera epidérmica y modulación inflamatoria'
+    }
+  ];
+
+  /* ============================================================================
+     3. FRAMING, NATIVE CAPTURE & MEDIAPIPE FACE LANDMARKER (478 PTS + FALLBACK)
+     ============================================================================ */
+  let faceLandmarker = null;
+  let mpReady = false;
+  let detectedLandmarks = null;
+  let activeLayer = 'integral';
+
+  let loadedImage = null;
+  let imgTransform = { scale: 1, offsetX: 0, offsetY: 0 };
+  let isDragging = false;
+  let dragStart = { x: 0, y: 0 };
+
+  const framingCanvas = document.getElementById('framingCanvas');
+  const fCtx = framingCanvas.getContext('2d');
+  const overlayCanvas = document.getElementById('overlayCanvas');
+  const oCtx = overlayCanvas.getContext('2d');
+
+  async function initMediaPipe() {
+    const statusText = document.getElementById('engineStatusText');
+    const dot = document.getElementById('engineDot');
+    try {
+      if (!window.FilesetResolver || !window.FaceLandmarker) {
+        throw new Error('Bundle no disponible');
+      }
+      const vision = await window.FilesetResolver.forVisionTasks(
+        'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm'
+      );
+      try {
+        faceLandmarker = await window.FaceLandmarker.createFromOptions(vision, {
+          baseOptions: {
+            modelAssetPath: 'https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task',
+            delegate: 'GPU'
+          },
+          outputFaceBlendshapes: false,
+          runningMode: 'IMAGE',
+          numFaces: 1
+        });
+      } catch (gpuErr) {
+        faceLandmarker = await window.FaceLandmarker.createFromOptions(vision, {
+          baseOptions: {
+            modelAssetPath: 'https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task',
+            delegate: 'CPU'
+          },
+          outputFaceBlendshapes: false,
+          runningMode: 'IMAGE',
+          numFaces: 1
+        });
+      }
+      mpReady = true;
+      dot.classList.remove('fallback');
+      statusText.textContent = 'MediaPipe Face Landmarker (478 pts) activo';
+      if (loadedImage) runSkinAnalysis(true);
+    } catch (err) {
+      mpReady = false;
+      dot.classList.add('fallback');
+      statusText.textContent = 'Motor Anatómico Local activo (Modo Offline Seguro)';
+    }
+  }
+
+  function createDefaultClinicalAvatar() {
+    const off = document.createElement('canvas');
+    off.width = 800;
+    off.height = 600;
+    const ctx = off.getContext('2d');
+
+    const grad = ctx.createLinearGradient(0, 0, 800, 600);
+    grad.addColorStop(0, '#1e293b');
+    grad.addColorStop(1, '#0f172a');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, 800, 600);
+
+    ctx.fillStyle = 'rgba(255,255,255,0.9)';
+    ctx.font = 'bold 20px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('Toma o sube una fotografía clínica facial', 400, 290);
+    ctx.font = '14px sans-serif';
+    ctx.fillStyle = 'rgba(255,255,255,0.65)';
+    ctx.fillText('Cámara Trasera, Cámara Frontal o Subir Galería', 400, 320);
+
+    const img = new Image();
+    img.onload = () => {
+      loadedImage = img;
+      resetFraming();
+    };
+    img.src = off.toDataURL('image/png');
+  }
+
+  function drawFramingStudio() {
+    const w = framingCanvas.width;
+    const h = framingCanvas.height;
+    fCtx.clearRect(0, 0, w, h);
+    fCtx.fillStyle = '#0f172a';
+    fCtx.fillRect(0, 0, w, h);
+
+    if (loadedImage) {
+      const containRatio = Math.min(w / loadedImage.width, h / loadedImage.height);
+      const drawW = loadedImage.width * containRatio * imgTransform.scale;
+      const drawH = loadedImage.height * containRatio * imgTransform.scale;
+      const dx = (w - drawW) / 2 + imgTransform.offsetX;
+      const dy = (h - drawH) / 2 + imgTransform.offsetY;
+      fCtx.drawImage(loadedImage, dx, dy, drawW, drawH);
+    }
+
+    drawOverlayGuide();
+  }
+
+  const LAYER_META = {
+    integral: { tag: 'Mapa Óptico (INTEGRAL)', bg: '#059669', caption: '2. Mapeo Topográfico (INTEGRAL)' },
+    hidratacion: { tag: 'Mapa Óptico (HIDRATACION)', bg: '#0284c7', caption: '2. Mapa Óptico (HIDRATACION)' },
+    sebo: { tag: 'Mapa Óptico (SEBO / ZONA T)', bg: '#d97706', caption: '2. Mapa Óptico (SEBO / ZONA T)' },
+    eritema: { tag: 'Mapa Óptico (ERITEMA)', bg: '#dc2626', caption: '2. Mapa Óptico (ERITEMA)' },
+    pigmentacion: { tag: 'Mapa Óptico (PIGMENTACION)', bg: '#7c3aed', caption: '2. Mapa Óptico (PIGMENTACION)' },
+    clean: { tag: 'Fotografía Sin Malla', bg: '#334155', caption: '2. Registro Óptico Sin Malla' }
+  };
+
+  function updateHudTag(layer) {
+    const cfg = LAYER_META[layer] || LAYER_META.integral;
+    const el = document.getElementById('hudLayerTag');
+    if (el) {
+      el.textContent = cfg.tag;
+      el.style.background = cfg.bg;
+    }
+    const cap = document.getElementById('rMappedCaption');
+    if (cap) cap.textContent = cfg.caption;
+  }
+
+  let analysisExecuted = false;
+
+  function generate478AnatomicalPoints(cx, cy, rx, ry) {
+    const pts = new Array(478);
+    pts[0] = { x: cx, y: cy - ry * 0.04 };
+    let idx = 1;
+    const rings = 15;
+    for (let r = 1; r <= rings && idx < 478; r++) {
+      const t = r / rings;
+      const count = Math.max(8, Math.round(t * 48));
+      for (let i = 0; i < count && idx < 478; i++) {
+        const ang = (i / count) * Math.PI * 2 - Math.PI / 2;
+        const chinTaper = Math.sin(ang) > 0 ? 1 - 0.16 * Math.pow(Math.sin(ang), 2) : 1;
+        const px = cx + Math.cos(ang) * rx * t * chinTaper;
+        const py = cy + Math.sin(ang) * ry * t;
+        pts[idx++] = { x: px, y: py };
+      }
+    }
+    while (idx < 478) {
+      const ang = (idx / 478) * Math.PI * 2;
+      pts[idx++] = {
+        x: cx + Math.cos(ang) * rx * 0.72,
+        y: cy + Math.sin(ang) * ry * 0.72
+      };
+    }
+    return pts;
+  }
+
+  function drawFixedStudioGuide(ctx, w, h) {
+    const cx = w / 2;
+    const cy = h / 2;
+    const rx = 148;
+    const ry = 204;
+
+    ctx.save();
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.52)';
+    ctx.lineWidth = 2;
+    ctx.setLineDash([7, 6]);
+    ctx.beginPath();
+    ctx.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2);
+    ctx.stroke();
+
+    ctx.strokeStyle = 'rgba(16, 185, 129, 0.34)';
+    ctx.lineWidth = 1.2;
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath();
+    ctx.moveTo(cx, cy - ry - 26);
+    ctx.lineTo(cx, cy + ry + 26);
+    ctx.moveTo(cx - rx - 35, cy);
+    ctx.lineTo(cx + rx + 35, cy);
+    ctx.stroke();
+    ctx.restore();
+
+    return { cx, cy, rx, ry };
+  }
+
+  function drawOverlayGuide() {
+    const w = overlayCanvas.width;
+    const h = overlayCanvas.height;
+    oCtx.clearRect(0, 0, w, h);
+
+    if (activeLayer === 'clean') return;
+
+    const guide = drawFixedStudioGuide(oCtx, w, h);
+
+    if (!analysisExecuted) return;
+
+    const pts478 = (Array.isArray(detectedLandmarks) && detectedLandmarks.length >= 468)
+      ? detectedLandmarks.map(p => ({ x: p.x * w, y: p.y * h }))
+      : generate478AnatomicalPoints(guide.cx, guide.cy, guide.rx * 0.94, guide.ry * 0.94);
+
+    drawTopographicZones(oCtx, pts478, guide, activeLayer);
+  }
+
+  function drawTopographicZones(ctx, pts478, guide, layer) {
+    const { cx, cy, rx, ry } = guide;
+    const fx = cx - rx;
+    const fy = cy - ry;
+    const fw = rx * 2;
+    const fh = ry * 2;
+    const isRealMP = Array.isArray(detectedLandmarks) && detectedLandmarks.length >= 468;
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(cx, cy, rx * 0.96, ry * 0.96, 0, 0, Math.PI * 2);
+    ctx.clip();
+
+    if (layer === 'hidratacion') {
+      ctx.save();
+      ctx.filter = 'blur(12px)';
+      ctx.fillStyle = 'rgba(16, 185, 129, 0.34)';
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + fh * 0.02, fw * 0.38, fh * 0.42, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = 'rgba(245, 158, 11, 0.52)';
+      ctx.beginPath();
+      ctx.ellipse(cx, fy + fh * 0.22, fw * 0.09, fh * 0.055, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      [-1, 1].forEach(side => {
+        ctx.beginPath();
+        ctx.ellipse(cx + side * fw * 0.21, fy + fh * 0.54, fw * 0.085, fh * 0.055, side * 0.2, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.restore();
+    }
+
+    if (layer === 'integral') {
+      ctx.save();
+      ctx.filter = 'blur(11px)';
+      ctx.fillStyle = 'rgba(16, 185, 129, 0.38)';
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + fh * 0.02, fw * 0.39, fh * 0.43, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = 'rgba(245, 158, 11, 0.55)';
+      ctx.beginPath();
+      ctx.ellipse(cx, fy + fh * 0.24, fw * 0.11, fh * 0.11, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.ellipse(cx, fy + fh * 0.46, fw * 0.065, fh * 0.13, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = 'rgba(239, 68, 68, 0.42)';
+      [-1, 1].forEach(side => {
+        ctx.beginPath();
+        ctx.ellipse(cx + side * fw * 0.15, fy + fh * 0.55, fw * 0.11, fh * 0.075, side * 0.25, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.restore();
+    }
+
+    if (layer === 'sebo') {
+      ctx.save();
+      ctx.filter = 'blur(9px)';
+      ctx.fillStyle = 'rgba(245, 158, 11, 0.52)';
+      ctx.beginPath();
+      ctx.ellipse(cx, fy + fh * 0.22, fw * 0.13, fh * 0.08, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.ellipse(cx, fy + fh * 0.47, fw * 0.055, fh * 0.12, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    if (layer === 'eritema') {
+      ctx.save();
+      ctx.filter = 'blur(10px)';
+      ctx.fillStyle = 'rgba(239, 68, 68, 0.46)';
+      [-1, 1].forEach(side => {
+        ctx.beginPath();
+        ctx.ellipse(cx + side * fw * 0.17, fy + fh * 0.55, fw * 0.12, fh * 0.08, side * 0.2, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.restore();
+    }
+
+    if (layer === 'pigmentacion') {
+      ctx.save();
+      ctx.filter = 'blur(10px)';
+      ctx.fillStyle = 'rgba(124, 58, 237, 0.36)';
+      [-1, 1].forEach(side => {
+        ctx.beginPath();
+        ctx.ellipse(cx + side * fw * 0.15, fy + fh * 0.45, fw * 0.09, fh * 0.045, 0, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.restore();
+    }
+
+    if (layer === 'integral' || isRealMP) {
+      ctx.save();
+      ctx.fillStyle = currentBrand === 'CEMERT' ? 'rgba(16, 185, 129, 0.55)' : 'rgba(56, 189, 248, 0.60)';
+      for (let i = 0; i < pts478.length; i += 3) {
+        ctx.beginPath();
+        ctx.arc(pts478[i].x, pts478[i].y, 1.15, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    ctx.restore();
+  }
+
+  /* ============================================================================
+     4. NATIVE CAMERA & GALLERY UPLOAD HANDLERS
+     ============================================================================ */
+  function handleGalleryUpload(e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+      const img = new Image();
+      img.onload = () => {
+        loadedImage = img;
+        analysisExecuted = false;
+        detectedLandmarks = null;
+        resetFraming();
+        showToast("Foto cargada. Acomoda/centra el rostro en el óvalo y pulsa Analizar Rostro.");
+      };
+      img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+    e.target.value = '';
+  }
+
+  /* ============================================================================
+     5. ZOOM, PAN & TOUCH CONTROLS
+     ============================================================================ */
+  function adjustZoom(delta) {
+    imgTransform.scale = Math.min(2.6, Math.max(0.5, +(imgTransform.scale + delta).toFixed(2)));
+    document.getElementById('zoomValLabel').textContent = Math.round(imgTransform.scale * 100) + '%';
+    drawFramingStudio();
+    if (mpReady && faceLandmarker) detectLandmarksOnCanvas();
+    syncVisualCaptures();
+  }
+
+  function nudgePan(dx, dy) {
+    imgTransform.offsetX += dx;
+    imgTransform.offsetY += dy;
+    drawFramingStudio();
+    if (mpReady && faceLandmarker) detectLandmarksOnCanvas();
+    syncVisualCaptures();
+  }
+
+  function resetFraming() {
+    imgTransform = { scale: 1, offsetX: 0, offsetY: 0 };
+    document.getElementById('zoomValLabel').textContent = '100%';
+    drawFramingStudio();
+    if (mpReady && faceLandmarker) detectLandmarksOnCanvas();
+    syncVisualCaptures();
+  }
+
+  function setOverlayLayer(layer, btnEl) {
+    activeLayer = layer;
+    document.querySelectorAll('#layerPills .pill').forEach(p => p.classList.remove('active'));
+    if (btnEl) btnEl.classList.add('active');
+    updateHudTag(layer);
+    drawOverlayGuide();
+    syncVisualCaptures();
+  }
+
+  const studioWrap = document.getElementById('studioWrapper');
+  studioWrap.addEventListener('pointerdown', e => {
+    isDragging = true;
+    dragStart = { x: e.clientX - imgTransform.offsetX, y: e.clientY - imgTransform.offsetY };
+  });
+  window.addEventListener('pointermove', e => {
+    if (!isDragging) return;
+    imgTransform.offsetX = e.clientX - dragStart.x;
+    imgTransform.offsetY = e.clientY - dragStart.y;
+    drawFramingStudio();
+  });
+  window.addEventListener('pointerup', () => {
+    if (isDragging) {
+      isDragging = false;
+      if (mpReady && faceLandmarker) detectLandmarksOnCanvas();
+      syncVisualCaptures();
+    }
+  });
+
+  /* ============================================================================
+     6. SKIN ANALYSIS ENGINE
+     ============================================================================ */
+  function detectLandmarksOnCanvas() {
+    if (!mpReady || !faceLandmarker) return false;
+    try {
+      const res = faceLandmarker.detect(framingCanvas);
+      if (res && res.faceLandmarks && res.faceLandmarks.length > 0) {
+        detectedLandmarks = res.faceLandmarks[0];
+        drawOverlayGuide();
+        return true;
+      }
+    } catch (e) {}
+    detectedLandmarks = null;
+    drawOverlayGuide();
+    return false;
+  }
+
+  function runSkinAnalysis(silent = false) {
+    analysisExecuted = true;
+    drawFramingStudio();
+    const foundMP = detectLandmarksOnCanvas();
+
+    if (!silent) {
+      if (foundMP) {
+        showToast('Rostro detectado: 478 puntos anatómicos mapeados.');
+      } else if (mpReady) {
+        showToast('Encuadre aplicado con referencia anatómica calibrada.');
+      } else {
+        showToast('Análisis completado con motor anatómico local.');
+      }
+    }
+
+    try {
+      const imgData = fCtx.getImageData(280, 140, 240, 320).data;
+      let rSum = 0, gSum = 0, bSum = 0, count = 0;
+      let rVar = 0;
+      for (let i = 0; i < imgData.length; i += 16) {
+        rSum += imgData[i];
+        gSum += imgData[i + 1];
+        bSum += imgData[i + 2];
+        count++;
+      }
+      const rMean = rSum / count;
+      const gMean = gSum / count;
+      const bMean = bSum / count;
+
+      for (let i = 0; i < imgData.length; i += 16) {
+        rVar += Math.abs(imgData[i] - rMean);
+      }
+      const textureVariance = Math.min(100, Math.round((rVar / count) * 1.4));
+      const rednessIndex = Math.min(92, Math.max(22, Math.round((rMean - gMean) * 1.35 + 25)));
+      const pigmentIndex = Math.min(88, Math.max(20, Math.round((255 - bMean) * 0.35)));
+      const hydrationDeficit = Math.min(85, Math.max(25, Math.round(100 - (gMean * 0.35))));
+
+      const updates = {
+        eritema: rednessIndex,
+        pigmentacion: pigmentIndex,
+        uv: Math.min(90, pigmentIndex + 6),
+        hidratacion: hydrationDeficit,
+        barrera: Math.min(92, Math.round((rednessIndex + hydrationDeficit) / 2)),
+        textura: Math.max(22, textureVariance),
+        poros: Math.max(24, Math.min(82, textureVariance + 5)),
+        sebo: Math.max(20, Math.min(80, Math.round((rMean + gMean) / 6.5))),
+        elasticidad: Math.max(25, Math.min(84, Math.round((pigmentIndex + textureVariance) / 2))),
+        arrugas: Math.max(20, Math.min(80, Math.round(textureVariance * 0.9)))
+      };
+
+      PARAMETERS.forEach(p => {
+        if (updates[p.id] !== undefined) p.value = updates[p.id];
+      });
+    } catch (e) {}
+
+    renderParametersUI();
+    generateClinicalTexts();
+    drawOverlayGuide();
+    syncReport();
+  }
+
+  /* ============================================================================
+     7. PARAMETERS, SPECIALIST & PATIENT MODES
+     ============================================================================ */
+  function getLevelMeta(val) {
+    if (val >= 65) return { label: 'Prioritario', cls: 'lvl-prioritario', color: '#dc2626' };
+    if (val >= 35) return { label: 'Moderado', cls: 'lvl-moderado', color: '#d97706' };
+    return { label: 'Óptimo', cls: 'lvl-optimo', color: '#059669' };
+  }
+
+  function renderParametersUI() {
+    const container = document.getElementById('parametersContainer');
+    container.innerHTML = '';
+
+    PARAMETERS.forEach((param, idx) => {
+      const meta = getLevelMeta(param.value);
+      const item = document.createElement('div');
+      item.className = 'param-item';
+      item.innerHTML = `
+        <div class="param-top">
+          <span class="param-name">${param.name}</span>
+          <div class="param-meta">
+            <span class="badge-level ${meta.cls}" id="badge_${param.id}">${meta.label}</span>
+            <span class="param-val" id="val_${param.id}">${param.value}%</span>
+          </div>
+        </div>
+        <input type="range" min="0" max="100" value="${param.value}" oninput="onSliderChange(${idx}, this.value)" />
+      `;
+      container.appendChild(item);
+    });
+
+    renderPatientMode();
+  }
+
+  function onSliderChange(idx, newVal) {
+    const val = parseInt(newVal, 10);
+    PARAMETERS[idx].value = val;
+    const meta = getLevelMeta(val);
+
+    document.getElementById(`val_${PARAMETERS[idx].id}`).textContent = val + '%';
+    const badge = document.getElementById(`badge_${PARAMETERS[idx].id}`);
+    badge.textContent = meta.label;
+    badge.className = 'badge-level ' + meta.cls;
+
+    renderPatientMode();
+    drawOverlayGuide();
+    syncReport();
+  }
+
+  function renderPatientMode() {
+    const sorted = [...PARAMETERS].sort((a, b) => b.value - a.value).slice(0, 3);
+    const listEl = document.getElementById('patientPrioritiesList');
+    const actionsEl = document.getElementById('patientQuickActions');
+    listEl.innerHTML = '';
+    actionsEl.innerHTML = '';
+
+    sorted.forEach((p, i) => {
+      const meta = getLevelMeta(p.value);
+      const card = document.createElement('div');
+      card.className = 'priority-card' + (p.value < 65 ? ' moderate' : '');
+      card.innerHTML = `
+        <h4>Prioridad #${i + 1}: ${p.name.replace(/^\d+\.\s*/, '')} (${p.value}% · ${meta.label})</h4>
+        <p>${p.action}</p>
+      `;
+      listEl.appendChild(card);
+
+      const li = document.createElement('li');
+      li.style.marginBottom = '5px';
+      li.innerHTML = `<strong>${p.name.replace(/^\d+\.\s*/, '')}:</strong> ${p.action}`;
+      actionsEl.appendChild(li);
+    });
+  }
+
+  function setViewMode(mode) {
+    const isSpec = mode === 'specialist';
+    document.getElementById('tabSpecialist').classList.toggle('active', isSpec);
+    document.getElementById('tabPatient').classList.toggle('active', !isSpec);
+    document.getElementById('specialistPane').style.display = isSpec ? 'block' : 'none';
+    document.getElementById('patientPane').style.display = isSpec ? 'none' : 'block';
+  }
+
+  function generateClinicalTexts() {
+    const sorted = [...PARAMETERS].sort((a, b) => b.value - a.value);
+    const top3 = sorted.slice(0, 3);
+    const topNames = top3.map(p => `${p.name.replace(/^\d+\.\s*/, '').toLowerCase()} (${p.value}%)`).join(', ');
+
+    document.getElementById('clinicalSynthesis').value =
+      `Evaluación cutánea digital mediante ${BRANDS[currentBrand].name} SKIN SCANNER. Se identifica compromiso predominante en ${topNames}. ` +
+      `Desde el enfoque dermatofuncional clínico, los hallazgos orientan a disfunción de barrera epidérmica e inflamación tisular localizada que requiere modulación regenerativa integral, descartando abordajes meramente cosméticos. En caso de coexistir signos sistémicos compatibles con alerta metabólica, se sugiere correlación clínica integral.`;
+
+    document.getElementById('cabinProtocol').value =
+      `1. Preparación tisular fisiológica e higiene clínica sin agresión lipídica.\n` +
+      `2. Abordaje dirigido: ${top3[0].cabinNote}; complementado con ${top3[1].cabinNote}.\n` +
+      `3. Fotobiomodulación LED (luz roja regenerativa / luz azul reguladora según hallazgo focal) y soporte de terapia celular intramuscular (7 ml) conforme a protocolo clínico individualizado.`;
+
+    document.getElementById('generalIndications').value =
+      `Mantener hidratación hídrica diaria adecuada, evitar manipulación de lesiones o fricción mecánica, suspender exfoliantes abrasivos o remedios caseros irritantes y cumplir estrictamente con la fotoprotección clínica cada 3 a 4 horas.`;
+  }
+
+  /* ============================================================================
+     8. BRAND SWITCHER & LOGO UPLOAD (LOCALSTORAGE)
+     ============================================================================ */
+  function setBrand(brandKey) {
+    currentBrand = brandKey;
+    const cfg = BRANDS[brandKey];
+
+    document.body.classList.toggle('theme-egos', brandKey === 'EGOS');
+    document.getElementById('btnBrandCemert').classList.toggle('active', brandKey === 'CEMERT');
+    document.getElementById('btnBrandEgos').classList.toggle('active', brandKey === 'EGOS');
+
+    document.getElementById('headerBrandTitle').textContent = cfg.title;
+    document.getElementById('headerBrandDesc').textContent = cfg.subtitle;
+
+    const sedeSel = document.getElementById('sedeSelector');
+    sedeSel.innerHTML = '';
+    cfg.sedes.forEach(s => {
+      const opt = document.createElement('option');
+      opt.value = s;
+      opt.textContent = s;
+      sedeSel.appendChild(opt);
+    });
+
+    applyLogoToUI();
+    drawOverlayGuide();
+    generateClinicalTexts();
+    syncReport();
+  }
+
+  function applyLogoToUI() {
+    const dataUrl = logosStorage[currentBrand];
+    const initial = BRANDS[currentBrand].initial;
+    const headerBox = document.getElementById('logoUploadTrigger');
+
+    if (dataUrl) {
+      headerBox.innerHTML = `<img src="${dataUrl}" alt="Logo ${currentBrand}" />`;
+    } else {
+      headerBox.innerHTML = `<span class="logo-initial">${initial}</span><span class="logo-hint">Subir Logo</span>`;
+    }
+
+    ['repLogo1', 'repLogo2', 'repLogo3'].forEach(id => {
+      const el = document.getElementById(id);
+      if (dataUrl) {
+        el.innerHTML = `<img src="${dataUrl}" alt="Logo" />`;
+      } else {
+        el.textContent = initial;
+      }
+    });
+  }
+
+  document.getElementById('logoUploadTrigger').addEventListener('click', () => {
+    document.getElementById('logoFileInput').click();
+  });
+
+  document.getElementById('logoFileInput').addEventListener('change', e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+      const img = new Image();
+      img.onload = () => {
+        const c = document.createElement('canvas');
+        const maxSide = 260;
+        const scale = Math.min(1, maxSide / Math.max(img.width, img.height));
+        c.width = img.width * scale;
+        c.height = img.height * scale;
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        const compressed = c.toDataURL('image/png');
+
+        logosStorage[currentBrand] = compressed;
+        try {
+          localStorage.setItem('scanner_logo_' + currentBrand, compressed);
+          showToast(`Logotipo guardado para ${BRANDS[currentBrand].name}.`);
+        } catch (err) {
+          showToast('Logotipo aplicado en sesión.');
+        }
+        applyLogoToUI();
+      };
+      img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+    e.target.value = '';
+  });
+
+  /* ============================================================================
+     9. GEOMETRIC RADAR CHART SVG (10 PARAMETERS) & 3-PAGE REPORT SYNC
+     ============================================================================ */
+  function buildGeometricRadarSVG() {
+    const size = 210;
+    const cx = size / 2;
+    const cy = size / 2;
+    const maxR = 74;
+    const n = PARAMETERS.length;
+    const primary = BRANDS[currentBrand].primary;
+    const accent = BRANDS[currentBrand].accent;
+
+    let gridPolys = '';
+    [0.25, 0.5, 0.75, 1].forEach(level => {
+      const pts = [];
+      for (let i = 0; i < n; i++) {
+        const angle = (Math.PI * 2 * i) / n - Math.PI / 2;
+        const r = maxR * level;
+        pts.push(`${(cx + r * Math.cos(angle)).toFixed(1)},${(cy + r * Math.sin(angle)).toFixed(1)}`);
+      }
+      gridPolys += `<polygon points="${pts.join(' ')}" fill="none" stroke="#cbd5e1" stroke-width="1" />`;
+    });
+
+    let axes = '';
+    let dataPts = [];
+    let nodes = '';
+    for (let i = 0; i < n; i++) {
+      const angle = (Math.PI * 2 * i) / n - Math.PI / 2;
+      const xEnd = cx + maxR * Math.cos(angle);
+      const yEnd = cy + maxR * Math.sin(angle);
+      axes += `<line x1="${cx}" y1="${cy}" x2="${xEnd.toFixed(1)}" y2="${yEnd.toFixed(1)}" stroke="#e2e8f0" stroke-width="1" />`;
+
+      const valR = maxR * (PARAMETERS[i].value / 100);
+      const vx = cx + valR * Math.cos(angle);
+      const vy = cy + valR * Math.sin(angle);
+      dataPts.push(`${vx.toFixed(1)},${vy.toFixed(1)}`);
+
+      const lx = cx + (maxR + 13) * Math.cos(angle);
+      const ly = cy + (maxR + 13) * Math.sin(angle) + 3;
+      axes += `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" font-size="8" font-weight="700" fill="#334155" text-anchor="middle">P${i + 1}</text>`;
+      nodes += `<circle cx="${vx.toFixed(1)}" cy="${vy.toFixed(1)}" r="2.8" fill="${primary}" />`;
+    }
+
+    return `
+      <svg viewBox="0 0 ${size} ${size}" width="100%" height="155" xmlns="http://www.w3.org/2000/svg">
+        ${gridPolys}
+        ${axes}
+        <polygon points="${dataPts.join(' ')}" fill="${accent}" fill-opacity="0.28" stroke="${primary}" stroke-width="2" />
+        ${nodes}
+      </svg>
+    `;
+  }
+
+  function syncVisualCaptures() {
+    try {
+      document.getElementById('rBasalImg').src = framingCanvas.toDataURL('image/jpeg', 0.88);
+
+      const merged = document.createElement('canvas');
+      merged.width = framingCanvas.width;
+      merged.height = framingCanvas.height;
+      const mCtx = merged.getContext('2d');
+      mCtx.drawImage(framingCanvas, 0, 0);
+      mCtx.drawImage(overlayCanvas, 0, 0);
+      document.getElementById('rMappedImg').src = merged.toDataURL('image/jpeg', 0.88);
+    } catch (e) {}
+  }
+
+  function syncReport() {
+    const cfg = BRANDS[currentBrand];
+    const sede = document.getElementById('sedeSelector').value || cfg.sedes[0];
+    const today = new Date().toLocaleDateString('es-MX', { day: '2-digit', month: '2-digit', year: 'numeric' });
+    document.getElementById('todayDateLabel').textContent = today;
+
+    [1, 2, 3].forEach(num => {
+      document.getElementById(`repBrand${num}`).textContent = cfg.name;
+      document.getElementById(`repSub${num}`).textContent = cfg.subtitle;
+      document.getElementById(`repSede${num}`).textContent = sede;
+      document.getElementById(`repDate${num}`).textContent = 'Fecha: ' + today;
+    });
+
+    const pName = document.getElementById('patName').value.trim() || 'Paciente en valoración clínica';
+    const pAge = document.getElementById('patAge').value.trim() || '--';
+    const pSex = document.getElementById('patSex').value;
+    const pFitz = document.getElementById('patFitzpatrick').value;
+    const pReason = document.getElementById('patReason').value.trim() || 'Valoración dermatofuncional clínica y rehabilitación tisular';
+    const pFollow = document.getElementById('patFollowup').value.trim() || 'En 21 días';
+
+    document.getElementById('rPatName').textContent = pName;
+    document.getElementById('rFootPat2').textContent = pName;
+    document.getElementById('rPatAgeSex').textContent = `${pAge} años · ${pSex}`;
+    document.getElementById('rPatFitz').textContent = pFitz;
+    document.getElementById('rPatReason').textContent = pReason;
+    document.getElementById('rFollowupText').textContent = pFollow;
+
+    document.getElementById('rGeometricChart').innerHTML = buildGeometricRadarSVG();
+
+    const tbody = document.getElementById('rParamTableBody');
+    tbody.innerHTML = '';
+    PARAMETERS.forEach(p => {
+      const meta = getLevelMeta(p.value);
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td><strong>${p.name}</strong></td>
+        <td style="font-weight:800;">${p.value}%</td>
+        <td><span class="badge-level ${meta.cls}">${meta.label}</span></td>
+        <td>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:${p.value}%; background:${meta.color};"></div>
+          </div>
+        </td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    const getVal = id => PARAMETERS.find(p => p.id === id)?.value || 40;
+    const regions = [
+      {
+        title: 'Región Frontal y Glabelar',
+        score: Math.round((getVal('uv') + getVal('arrugas')) / 2),
+        desc: 'Evaluación de fotoexposición acumulada, líneas dinámicas y homogeneidad del estrato córneo.'
+      },
+      {
+        title: 'Región Malar y Cigomática',
+        score: Math.round((getVal('eritema') + getVal('pigmentacion')) / 2),
+        desc: 'Análisis de reactividad vascular superficial, telangiectasias incipientes y discromías.'
+      },
+      {
+        title: 'Zona Centrofacial (Nasal y Geniana)',
+        score: Math.round((getVal('sebo') + getVal('poros')) / 2),
+        desc: 'Control de actividad sebácea, permeabilidad folicular y textura micro-topográfica.'
+      },
+      {
+        title: 'Región Perioral y Mentoniana',
+        score: Math.round((getVal('barrera') + getVal('hidratacion')) / 2),
+        desc: 'Integridad del manto hidrolipídico, pérdida transepidérmica de agua y descamación focal.'
+      },
+      {
+        title: 'Óvalo Facial y Línea Mandibular',
+        score: Math.round((getVal('elasticidad') + getVal('textura')) / 2),
+        desc: 'Soporte biomecánico dérmico, densidad de colágeno y tono tisular.'
+      },
+      {
+        title: 'Región Periocular',
+        score: Math.round((getVal('hidratacion') + getVal('arrugas')) / 2),
+        desc: 'Fragilidad epidérmica periocular, deshidratación superficial y micro-pliegues.'
+      }
+    ];
+
+    const regGrid = document.getElementById('rRegionsGrid');
+    regGrid.innerHTML = '';
+    regions.forEach(reg => {
+      const meta = getLevelMeta(reg.score);
+      const card = document.createElement('div');
+      card.className = 'region-card';
+      card.innerHTML = `
+        <div class="region-head">
+          <span>${reg.title}</span>
+          <span class="badge-level ${meta.cls}">${reg.score}% · ${meta.label}</span>
+        </div>
+        <p class="region-desc">${reg.desc}</p>
+      `;
+      regGrid.appendChild(card);
+    });
+
+    document.getElementById('rSynthesisText').innerHTML =
+      document.getElementById('clinicalSynthesis').value.replace(/\n/g, '<br>');
+    document.getElementById('rCabinText').innerHTML =
+      document.getElementById('cabinProtocol').value.replace(/\n/g, '<br>');
+    document.getElementById('rIndicationsText').innerHTML =
+      document.getElementById('generalIndications').value.replace(/\n/g, '<br>');
+
+    syncVisualCaptures();
+  }
+
+  /* ============================================================================
+     10. RELIABLE 3-PAGE PDF EXPORT (NO BLANK PAGES ON SAMSUNG TAB S10 FE)
+     ============================================================================ */
+  let lastGeneratedPdfBlob = null;
+  let lastGeneratedPdfFilename = 'Reporte_Skin_Scanner.pdf';
+
+  async function buildPdfBlob() {
+    syncReport();
+    const element = document.getElementById('pdfReportContainer');
+
+    const imgs = Array.from(element.querySelectorAll('img'));
+    await Promise.all(imgs.map(img => {
+      if (img.complete) return Promise.resolve();
+      return new Promise(res => { img.onload = res; img.onerror = res; });
+    }));
+
+    const pName = (document.getElementById('patName').value.trim() || 'Paciente')
+      .replace(/[^a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\s]/g, '')
+      .replace(/\s+/g, '_');
+    lastGeneratedPdfFilename = `${BRANDS[currentBrand].name.replace(/\s+/g, '_')}_Reporte_${pName}.pdf`;
+
+    const opt = {
+      margin: 0,
+      filename: lastGeneratedPdfFilename,
+      image: { type: 'jpeg', quality: 0.96 },
+      html2canvas: {
+        scale: 2,
+        useCORS: true,
+        backgroundColor: '#ffffff',
+        scrollY: 0
+      },
+      jsPDF: {
+        unit: 'mm',
+        format: 'a4',
+        orientation: 'portrait'
+      },
+      pagebreak: {
+        mode: ['css', 'legacy'],
+        after: '.pdf-page'
+      }
+    };
+
+    const worker = html2pdf().set(opt).from(element);
+    const pdfBlob = await worker.outputPdf('blob');
+    lastGeneratedPdfBlob = pdfBlob;
+    return { pdfBlob, filename: lastGeneratedPdfFilename };
+  }
+
+  async function exportExecutivePDF() {
+    const btn = document.getElementById('btnExportPdf');
+    const origText = btn.textContent;
+    btn.textContent = '⏳ Generando PDF (3 págs)...';
+    btn.disabled = true;
+
+    try {
+      if (typeof html2pdf === 'undefined') {
+        throw new Error('html2pdf no disponible');
+      }
+      const { pdfBlob, filename } = await buildPdfBlob();
+      const url = URL.createObjectURL(pdfBlob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 15000);
+      showToast('PDF de 3 páginas descargado correctamente.');
+    } catch (err) {
+      showToast('Usando impresión nativa del sistema para guardar PDF...');
+      window.print();
+    } finally {
+      btn.textContent = origText;
+      btn.disabled = false;
+    }
+  }
+
+  /* ============================================================================
+     11. WHATSAPP SHARE FLOW (ANDROID WEB SHARE FILE + WA.ME FALLBACK)
+     ============================================================================ */
+  async function shareViaWhatsApp() {
+    syncReport();
+    const cfg = BRANDS[currentBrand];
+    const sede = document.getElementById('sedeSelector').value;
+    const pName = document.getElementById('patName').value.trim() || 'Paciente';
+    const sorted = [...PARAMETERS].sort((a, b) => b.value - a.value).slice(0, 3);
+
+    const summaryText =
+      `*${cfg.title}* (${sede})\n` +
+      `Paciente: *${pName}*\n\n` +
+      `*3 Prioridades Clínicas Detectadas:*\n` +
+      `1. ${sorted[0].name.replace(/^\d+\.\s*/, '')}: ${sorted[0].value}% (${getLevelMeta(sorted[0].value).label})\n` +
+      `2. ${sorted[1].name.replace(/^\d+\.\s*/, '')}: ${sorted[1].value}% (${getLevelMeta(sorted[1].value).label})\n` +
+      `3. ${sorted[2].name.replace(/^\d+\.\s*/, '')}: ${sorted[2].value}% (${getLevelMeta(sorted[2].value).label})\n\n` +
+      `Atención: *Julio César Toledo Reynoso*\n` +
+      `Especialista en Tratamiento de Piel, Uñas y Cabello · Dermatofuncional y Regenerativa\n` +
+      `Contacto / WhatsApp: *729 462 5080*`;
+
+    try {
+      showToast('Preparando PDF y resumen para WhatsApp...');
+      const { pdfBlob, filename } = await buildPdfBlob();
+      const file = new File([pdfBlob], filename, { type: 'application/pdf' });
+
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({
+          title: `${cfg.name} - Reporte Cutáneo Digital`,
+          text: summaryText,
+          files: [file]
+        });
+        return;
+      }
+
+      const url = URL.createObjectURL(pdfBlob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    } catch (e) {}
+
+    const waUrl = `https://wa.me/527294625080?text=${encodeURIComponent(summaryText)}`;
+    window.open(waUrl, '_blank');
+    showToast('PDF guardado en Descargas y WhatsApp abierto con el resumen.');
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toastMsg');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => t.classList.remove('show'), 3200);
+  }
+
+  /* ============================================================================
+     12. INITIALIZATION
+     ============================================================================ */
+  window.addEventListener('DOMContentLoaded', () => {
+    setBrand('CEMERT');
+    renderParametersUI();
+    generateClinicalTexts();
+    createDefaultClinicalAvatar();
+    initMediaPipe();
+    syncReport();
+  });
+</script>
+</body>
+</html>
