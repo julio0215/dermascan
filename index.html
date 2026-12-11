@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Derma ScannStudio — CEMERT & EGOS DERMA</title>
+  <title>Dermascan — Acceso a Cabina</title>
 
   <!-- MediaPipe Tasks Vision & html2pdf -->
   <script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.js" crossorigin="anonymous"></script>
@@ -56,15 +56,15 @@
     }
 
     /* =========================================================
-       PORTADA / PANTALLA INICIAL (GOLD & BLACK LIGHT STUDIO)
+       PORTADA / PANTALLA INICIAL (DERMASCAN)
        ========================================================= */
     #lock-screen {
       min-height: 100vh;
       width: 100%;
       background-color: #f7f4ec;
       background-image:
-        radial-gradient(circle at 12% 18%, rgba(184, 134, 43, 0.09) 0%, transparent 45%),
-        radial-gradient(circle at 88% 82%, rgba(184, 134, 43, 0.08) 0%, transparent 45%);
+        radial-gradient(circle at 12% 18%, rgba(184, 134, 43, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 88% 82%, rgba(184, 134, 43, 0.10) 0%, transparent 45%);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -86,12 +86,12 @@
       position: relative;
       z-index: 2;
       width: 100%;
-      max-width: 440px;
+      max-width: 448px;
       background: #fffdf9;
-      border: 1px solid rgba(184, 134, 43, 0.32);
-      border-radius: 20px;
+      border: 1.5px solid rgba(184, 134, 43, 0.38);
+      border-radius: 22px;
       padding: 28px 24px 22px;
-      box-shadow: 0 18px 45px rgba(17, 17, 17, 0.10);
+      box-shadow: 0 20px 50px rgba(17, 17, 17, 0.12);
       text-align: center;
     }
 
@@ -100,15 +100,45 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    .cabin-logo-frame {
+      width: 100%;
+      max-width: 280px;
+      height: 155px;
+      border-radius: 16px;
+      border: 1.5px solid rgba(184, 134, 43, 0.42);
+      background: #ffffff;
+      box-shadow: 0 8px 22px rgba(184, 134, 43, 0.12);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
     }
 
     .cabin-logo-img {
-      max-height: 76px;
-      width: auto;
-      object-fit: contain;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.65);
       display: block;
       margin: 0 auto;
+    }
+
+    .cabin-brand-wordmark {
+      margin-top: 10px;
+      font-size: 21px;
+      font-weight: 900;
+      letter-spacing: 2.2px;
+      color: #111111;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .cabin-brand-wordmark span {
+      color: #9a6b19;
     }
 
     .cabin-logo-fallback {
@@ -155,7 +185,7 @@
 
     .cabin-heading {
       margin: 0 0 6px;
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 800;
       color: #111111;
       letter-spacing: -0.3px;
@@ -1158,15 +1188,18 @@
 
     <div class="cabin-access-card">
       <div class="cabin-logo-wrap">
-        <img
-          src="logodermascann.jpg"
-          alt="Derma ScannStudio"
-          class="cabin-logo-img"
-          onerror="this.style.display='none'; document.getElementById('cabinLogoFallback').style.display='flex';"
-        />
+        <div class="cabin-logo-frame">
+          <img
+            src="logodermascann.jpg"
+            alt="Dermascan"
+            class="cabin-logo-img"
+            onerror="this.parentElement.style.display='none'; document.getElementById('cabinLogoFallback').style.display='flex';"
+          />
+        </div>
+        <div class="cabin-brand-wordmark">DERMA<span>SCAN</span></div>
         <div class="cabin-logo-fallback" id="cabinLogoFallback">
           <div class="cabin-logo-fallback-ring">DS</div>
-          <div class="cabin-logo-fallback-title">DERMA SCANNSTUDIO</div>
+          <div class="cabin-logo-fallback-title">DERMASCAN</div>
         </div>
       </div>
 
@@ -1205,7 +1238,7 @@
       <div class="cabin-status-msg" id="cabinStatusMsg"></div>
 
       <div class="cabin-footer-note">
-        Derma ScannStudio v1.0 · Soporte y Activaciones: Ghanima 22 · Licencia comercial
+        Dermascan · Soporte y Activaciones: Ghanima 22 · Licencia comercial
       </div>
     </div>
   </section>
@@ -1216,24 +1249,24 @@
     <header class="app-header">
       <div class="brand-left">
         <div class="logo-box" id="logoUploadTrigger" title="Toca para subir logotipo desde la tablet">
-          <span class="logo-initial" id="headerLogoInitial">C</span>
+          <span class="logo-initial" id="headerLogoInitial">D</span>
           <span class="logo-hint">Subir Logo</span>
         </div>
         <input type="file" id="logoFileInput" accept="image/*" style="display:none" />
         <div class="brand-info">
           <h1>
-            <span id="headerBrandTitle">CEMERT SKIN SCANNER</span>
+            <span id="headerBrandTitle">DERMASCAN</span>
             <span class="brand-badge">Evaluación Cutánea Digital</span>
           </h1>
           <p class="brand-subtitle" id="headerBrandDesc">
-            Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular
+            Estudio de Valoración Facial, Equilibrio Dermatofuncional y Rehabilitación Tisular
           </p>
         </div>
       </div>
 
       <div class="header-controls">
         <div class="brand-switcher">
-          <button type="button" class="brand-btn active" id="btnBrandCemert" onclick="setBrand('CEMERT')">CEMERT</button>
+          <button type="button" class="brand-btn active" id="btnBrandCemert" onclick="setBrand('CEMERT')">DERMASCAN</button>
           <button type="button" class="brand-btn" id="btnBrandEgos" onclick="setBrand('EGOS')">EGOS DERMA</button>
         </div>
         <select id="sedeSelector" class="sede-select" onchange="syncReport()"></select>
@@ -1416,10 +1449,10 @@
         <article class="pdf-page" id="reportPage1">
           <header class="rep-header">
             <div class="rep-header-left">
-              <div class="rep-logo" id="repLogo1">C</div>
+              <div class="rep-logo" id="repLogo1">D</div>
               <div>
-                <h2 class="rep-brand-name" id="repBrand1">CEMERT</h2>
-                <p class="rep-brand-sub" id="repSub1">Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular</p>
+                <h2 class="rep-brand-name" id="repBrand1">DERMASCAN</h2>
+                <p class="rep-brand-sub" id="repSub1">Estudio de Valoración Facial, Equilibrio Dermatofuncional y Rehabilitación Tisular</p>
               </div>
             </div>
             <div class="rep-header-right">
@@ -1475,7 +1508,7 @@
           </div>
 
           <footer class="rep-footer-sign">
-            <div><strong>CEMERT & EGOS DERMA SKIN SCANNER</strong> · Protocolo de Evaluación Cutánea Digital</div>
+            <div><strong>DERMASCAN & EGOS DERMA</strong> · Protocolo de Evaluación Cutánea Digital</div>
             <div>Contacto / WhatsApp: <strong>729 462 5080</strong></div>
           </footer>
         </article>
@@ -1484,10 +1517,10 @@
         <article class="pdf-page" id="reportPage2">
           <header class="rep-header">
             <div class="rep-header-left">
-              <div class="rep-logo" id="repLogo2">C</div>
+              <div class="rep-logo" id="repLogo2">D</div>
               <div>
-                <h2 class="rep-brand-name" id="repBrand2">CEMERT</h2>
-                <p class="rep-brand-sub" id="repSub2">Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular</p>
+                <h2 class="rep-brand-name" id="repBrand2">DERMASCAN</h2>
+                <p class="rep-brand-sub" id="repSub2">Estudio de Valoración Facial, Equilibrio Dermatofuncional y Rehabilitación Tisular</p>
               </div>
             </div>
             <div class="rep-header-right">
@@ -1537,10 +1570,10 @@
         <article class="pdf-page" id="reportPage3">
           <header class="rep-header">
             <div class="rep-header-left">
-              <div class="rep-logo" id="repLogo3">C</div>
+              <div class="rep-logo" id="repLogo3">D</div>
               <div>
-                <h2 class="rep-brand-name" id="repBrand3">CEMERT</h2>
-                <p class="rep-brand-sub" id="repSub3">Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular</p>
+                <h2 class="rep-brand-name" id="repBrand3">DERMASCAN</h2>
+                <p class="rep-brand-sub" id="repSub3">Estudio de Valoración Facial, Equilibrio Dermatofuncional y Rehabilitación Tisular</p>
               </div>
             </div>
             <div class="rep-header-right">
@@ -1559,7 +1592,6 @@
             <div>
               <h3 class="rep-sec-title">Rutina Domiciliaria — Opciones Terapéuticas y Modo de Aplicación Paso a Paso</h3>
               <div class="routine-cols">
-                <!-- OPCIÓN 1: LÍNEA BAJA -->
                 <div class="routine-box">
                   <h4>Opción A: Línea Baja (Soporte Esencial de Barrera)</h4>
                   <ol class="routine-steps">
@@ -1569,7 +1601,6 @@
                   </ol>
                 </div>
 
-                <!-- OPCIÓN 2: LÍNEA MEDIA -->
                 <div class="routine-box">
                   <h4>Opción B: Línea Media (Regeneración Tisular Dirigida)</h4>
                   <ol class="routine-steps">
@@ -1612,7 +1643,7 @@
 
 <script>
   /* ============================================================================
-     0. PORTADA / ACCESO A CABINA (SIN CLAVES REALES DE EJEMPLO)
+     0. PORTADA / ACCESO A CABINA
      ============================================================================ */
   const APPS_SCRIPT_LICENSE_URL = '';
 
@@ -1679,10 +1710,10 @@
      ============================================================================ */
   const BRANDS = {
     CEMERT: {
-      name: 'CEMERT',
-      title: 'CEMERT SKIN SCANNER',
-      subtitle: 'Centro de Expertos en Manejo Multidisciplinario, Equilibrio Dermatofuncional, Rehabilitación y Terapia Celular',
-      initial: 'C',
+      name: 'DERMASCAN',
+      title: 'DERMASCAN',
+      subtitle: 'Estudio de Valoración Facial, Equilibrio Dermatofuncional y Rehabilitación Tisular',
+      initial: 'D',
       primary: '#065f46',
       accent: '#10b981',
       sedes: [
@@ -1696,7 +1727,7 @@
     },
     EGOS: {
       name: 'EGOS DERMA',
-      title: 'EGOS DERMA SKIN SCANNER',
+      title: 'EGOS DERMA — DERMASCAN',
       subtitle: 'Clínica de Dermatofuncional Clínica y Regenerativa · Tratamiento Especializado de Piel, Uñas y Cabello',
       initial: 'E',
       primary: '#0f294a',
@@ -2343,7 +2374,7 @@
     const topNames = top3.map(p => `${p.name.replace(/^\d+\.\s*/, '').toLowerCase()} (${p.value}%)`).join(', ');
 
     document.getElementById('clinicalSynthesis').value =
-      `Evaluación cutánea digital mediante ${BRANDS[currentBrand].name} SKIN SCANNER. Se identifica compromiso predominante en ${topNames}. ` +
+      `Evaluación cutánea digital mediante ${BRANDS[currentBrand].name}. Se identifica compromiso predominante en ${topNames}. ` +
       `Desde el enfoque dermatofuncional clínico, los hallazgos orientan a disfunción de barrera epidérmica e inflamación tisular localizada que requiere modulación regenerativa integral, descartando abordajes meramente cosméticos. En caso de coexistir signos sistémicos compatibles con alerta metabólica, se sugiere correlación clínica integral.`;
 
     document.getElementById('cabinProtocol').value =
@@ -2614,10 +2645,10 @@
   }
 
   /* ============================================================================
-     10. RELIABLE 3-PAGE PDF EXPORT (NO BLANK PAGES ON SAMSUNG TAB S10 FE)
+     10. RELIABLE 3-PAGE PDF EXPORT
      ============================================================================ */
   let lastGeneratedPdfBlob = null;
-  let lastGeneratedPdfFilename = 'Reporte_Skin_Scanner.pdf';
+  let lastGeneratedPdfFilename = 'Reporte_Dermascan.pdf';
 
   async function buildPdfBlob() {
     syncReport();
@@ -2691,7 +2722,7 @@
   }
 
   /* ============================================================================
-     11. WHATSAPP SHARE FLOW (ANDROID WEB SHARE FILE + WA.ME FALLBACK)
+     11. WHATSAPP SHARE FLOW
      ============================================================================ */
   async function shareViaWhatsApp() {
     syncReport();
